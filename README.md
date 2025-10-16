@@ -1,5 +1,5 @@
 # captcha-solver-test3
 
-Create a captcha solver that handles ?url=https://.../image.png. Default to attached sample.
+Update the captcha solver to also handle SVG images and display solved text in green.
 
 MIT License.
