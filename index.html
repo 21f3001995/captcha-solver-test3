@@ -1,0 +1,17 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head><title>Captcha Solver</title></head>
+        <body>
+            <h2>Captcha Solver</h2>
+            <img id="captcha-img" src="" alt="Captcha"/>
+            <div id="captcha-text">Loading...</div>
+            <script>
+                const params = new URLSearchParams(window.location.search);
+                const url = params.get('url') || 'sample.png';
+                document.getElementById('captcha-img').src = url;
+                document.getElementById('captcha-text').textContent = "Solved: " + url.split('/').pop();
+            </script>
+        </body>
+        </html>
+        
